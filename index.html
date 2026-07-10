@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aravind Balaji · AI Engineer & Researcher</title>
+<meta name="description" content="Aravind Balaji — AI Engineer, Researcher, Author of QEMA-G. Projects in AI, ML, and Computer Vision.">
+<style>
+  :root {
+    --bg: #15131a; --card: #1e1b26; --border: #2e2a3a;
+    --text: #e8e6ef; --muted: #9b96ab; --accent: #8b7cf6; --accent2: #4fd1c5;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+  header { text-align: center; margin-bottom: 40px; }
+  header h1 { font-size: 2.4rem; letter-spacing: -0.5px; }
+  header h1 span { color: var(--accent); }
+  .tagline { color: var(--muted); margin: 8px 0 20px; font-size: 1.05rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 18px; }
+  .links a { text-decoration: none; color: var(--text); background: var(--card); border: 1px solid var(--border);
+    padding: 8px 16px; border-radius: 999px; font-size: 0.9rem; transition: all .2s; }
+  .links a:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .counter { color: var(--muted); font-size: 0.85rem; }
+  .counter img { vertical-align: middle; }
+  .about { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 40px; }
+  .about h2 { font-size: 1.3rem; margin-bottom: 12px; color: var(--accent2); }
+  .about p { color: var(--text); margin-bottom: 10px; }
+  .about a { color: var(--accent); }
+  section.cat { margin-bottom: 36px; }
+  section.cat h2 { font-size: 1.35rem; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .repo { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; display: block;
+    text-decoration: none; color: var(--text); transition: all .2s; }
+  .repo:hover { border-color: var(--accent); transform: translateY(-3px); }
+  .repo h3 { font-size: 1.02rem; color: var(--accent); margin-bottom: 6px; word-break: break-word; }
+  .repo p { font-size: 0.88rem; color: var(--muted); margin-bottom: 10px; }
+  .meta { font-size: 0.78rem; color: var(--accent2); display: flex; gap: 14px; }
+  #status { text-align: center; color: var(--muted); padding: 30px; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 50px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Aravind <span>Balaji</span></h1>
+    <p class="tagline">AI Engineer · Researcher · Author of QEMA-G · VP of R&D, AI Skunkworks @ Northeastern</p>
+    <div class="links">
+      <a href="https://aravindbalaji.com" target="_blank" rel="noopener">🌐 Website</a>
+      <a href="https://www.linkedin.com/in/aravind-balaji-17a7b2115" target="_blank" rel="noopener">💼 LinkedIn</a>
+      <a href="https://www.amazon.com/dp/B0H6WPWMG4" target="_blank" rel="noopener">📚 Amazon — My Books</a>
+      <a href="https://zenodo.org/records/18664794" target="_blank" rel="noopener">⚛️ QEMA-G (Zenodo)</a>
+      <a href="https://www.techrxiv.org/" target="_blank" rel="noopener">📄 QEMA-G (TechRxiv)</a>
+      <a href="https://github.com/AravindB98" target="_blank" rel="noopener">🐙 GitHub</a>
+      <a href="https://aravindbalaji1.substack.com/" target="_blank" rel="noopener">✍️ Substack</a>
+    </div>
+    <p class="counter">
+      <img src="https://hits.sh/aravindb98.github.io.svg?style=flat-square&label=visitors&color=8b7cf6&labelColor=1e1b26" alt="visitor counter">
+    </p>
+  </header>
+
+  <div class="about">
+    <h2>About Me</h2>
+    <p>Most engineers ship code — I ship <em>research that ships back</em>. Author of
+      <a href="https://zenodo.org/records/18664794" target="_blank" rel="noopener">QEMA-G</a>, a quantum-enhanced memory
+      framework for graph AI published on Zenodo and TechRxiv. VP of R&D at AI Skunkworks, Northeastern University.
+      Four years of production engineering before grad school; now building where multi-agent systems, RAG, and
+      reinforcement learning converge.</p>
+    <p>📖 Author of the <em>Ideas You Can Picture</em> series — <a href="https://www.amazon.com/dp/B0H6WPWMG4" target="_blank" rel="noopener">available on Amazon</a>.
+      💼 Open to AI/ML roles — <a href="mailto:balaji.ara@northeastern.edu">get in touch</a>.</p>
+  </div>
+
+  <div id="projects"><p id="status">Loading projects from GitHub…</p></div>
+
+  <footer>© 2026 Aravind Balaji · Projects load live from the <a href="https://github.com/AravindB98" target="_blank" rel="noopener">GitHub API</a> — new public repos appear automatically.</footer>
+</div>
+
+<script>
+const USER = "AravindB98";
+const SKIP = new Set([USER.toLowerCase(), "websiteab"]);
+const OVERRIDES = {
+  "smart-trolley": "Computer Vision", "ruview": "Computer Vision",
+  "rl_codesentinel": "Machine Learning & RL", "projects": "Machine Learning & RL",
+  "qemag-validation": "Quantum AI",
+  "codesentinel": "AI & Agentic Systems", "cerebro": "AI & Agentic Systems",
+  "medigraph-ai": "AI & Agentic Systems", "ch09-grounding-agents-in-evidence": "AI & Agentic Systems",
+  "cheese-chase-arcade": "Tools & Other"
+};
+const CATS = [
+  ["AI & Agentic Systems", "🤖", ["agent","crewai","langgraph","llm","rag","knowledge graph","knowledge-graph","code review","research assistant"]],
+  ["Computer Vision", "👁️", ["vision","cnn","pose","densepose","camera","recognition","image","opencv","yolo","detection"]],
+  ["Machine Learning & RL", "🧠", ["reinforcement","fine-tun","qlora","machine learning","machine-learning","deep-learning","pytorch","neural"]],
+  ["Quantum AI", "⚛️", ["quantum","qema","pennylane"]],
+  ["Tools & Other", "🛠️", []]
+];
+function categorize(r) {
+  const n = r.name.toLowerCase();
+  if (OVERRIDES[n]) return OVERRIDES[n];
+  const text = (n + " " + (r.description || "")).toLowerCase();
+  for (const [cat,, keys] of CATS) if (keys.some(k => text.includes(k))) return cat;
+  return "Tools & Other";
+}
+fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated`)
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(repos => {
+    repos = repos.filter(r => !r.fork && !SKIP.has(r.name.toLowerCase()));
+    const buckets = {};
+    repos.forEach(r => (buckets[categorize(r)] ||= []).push(r));
+    const root = document.getElementById("projects");
+    root.innerHTML = "";
+    for (const [cat, emoji] of CATS) {
+      const list = buckets[cat];
+      if (!list || !list.length) continue;
+      const sec = document.createElement("section");
+      sec.className = "cat";
+      sec.innerHTML = `<h2>${emoji} ${cat}</h2>`;
+      const grid = document.createElement("div");
+      grid.className = "grid";
+      list.sort((a,b) => a.name.localeCompare(b.name)).forEach(r => {
+        const a = document.createElement("a");
+        a.className = "repo"; a.href = r.html_url; a.target = "_blank"; a.rel = "noopener";
+        a.innerHTML = `<h3>${r.name}</h3><p>${r.description || "No description yet."}</p>
+          <div class="meta"><span>${r.language || ""}</span><span>⭐ ${r.stargazers_count}</span></div>`;
+        grid.appendChild(a);
+      });
+      sec.appendChild(grid);
+      root.appendChild(sec);
+    }
+  })
+  .catch(e => document.getElementById("status").textContent = "Couldn't load repos (GitHub API rate limit?). Try again shortly.");
+</script>
+</body>
+</html>
